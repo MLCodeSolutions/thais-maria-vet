@@ -28,8 +28,8 @@ E-mail, Facebook, depoimentos, preços, bairros e promessas do Protocolo Pet 360
 **não** foram informados e por isso não aparecem no site — não invente esses
 dados.
 
-> O número `557799668224` foi validado no `wa.me` e abre o perfil
-> “Dra Thaís Maria”. Confirmar com a cliente antes de publicar.
+> O número `557799668224` foi validado no `wa.me`: o link abre o envio para
+> esse telefone. Confirmar com a cliente antes de publicar.
 
 ## Paleta
 
@@ -159,7 +159,7 @@ git push origin v1.0.0
 4. **Inserir → Incorporar → aba “Incorporar código”**.
    - **Recomendado:** cole `dist/embed.html` (~2 KB). Ele mostra a marca
      enquanto busca a página e depois carrega o site completo.
-   - **Alternativa:** cole `dist/index.html` (~214 KB inline) se o campo aceitar.
+   - **Alternativa:** cole `dist/index.html` (~217 KB inline) se o campo aceitar.
 5. Selecione o bloco e arraste as alças até as quatro bordas; estique a altura
    ao máximo.
 6. Apague todos os outros blocos/seções: a página deve conter **somente** o
