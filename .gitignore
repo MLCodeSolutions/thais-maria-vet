@@ -1,0 +1,29 @@
+# Segredos
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependências e sistema
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Material local / não publicado
+_reference/
+dist/preview.html
+*.local.html
+/Fotos/
+/Logo/
+/videos/
+/INFORMAÇÕES.txt
+/INFORMAÇOES.txt
+/Informaçoes.txt
+/Informacoes.txt
+/Textos-do-Site_*.docx
+
+# Logs
+*.log
